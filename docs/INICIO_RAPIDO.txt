@@ -1,0 +1,389 @@
+================================================================================
+                  SURVEY IA EM REDES MÓVEIS 2024-2025
+                        GUIA DE INÍCIO RÁPIDO
+================================================================================
+
+ARQUIVOS CRIADOS:
+  1. SURVEY_IA_REDES_MOVEIS_2024-2025.md (78 KB, 1466 linhas)
+     → Documento principal com 100+ papers detalhados
+
+  2. REFERENCIAS_RAPIDAS.md (17 KB, 312 linhas)
+     → Tabelas de referência para consulta rápida
+
+  3. README.md (12 KB, 367 linhas)
+     → Guia de navegação e instruções de uso
+
+  4. INICIO_RAPIDO.txt (este arquivo)
+     → Orientações de início
+
+TAMANHO TOTAL: 107 KB em 2.145 linhas de conteúdo
+
+================================================================================
+                              COMECE AQUI
+================================================================================
+
+PASSO 1: ESCOLHA SEU CAMINHO
+├─ Mestrando? → Vá para SEÇÃO A
+├─ Professor? → Vá para SEÇÃO B
+├─ Pesquisador? → Vá para SEÇÃO C
+└─ Apenas navegar? → Vá para SEÇÃO D
+
+================================================================================
+SEÇÃO A: SOU MESTRANDO - ESCOLHENDO TEMA
+================================================================================
+
+1. Abra: REFERENCIAS_RAPIDAS.md
+
+2. Encontre sua linha de pesquisa em "Tabela 8: Alinhamento com Linhas"
+
+   Opções:
+   ✓ mMIMO + IA           → 15+ papers, foco: channel est., precoding
+   ✓ Cell-Free + IA       → 8+ papers,  foco: power allocation
+   ✓ O-RAN + IA           → 6+ papers,  foco: RIC, optimization
+   ✓ SDN + IA             → 10+ papers, foco: slicing, prediction
+   ✓ Small Cells + IA     → 7+ papers,  foco: handover, load balance
+   ✓ WiFi Sensing + IA    → 8+ papers,  foco: HAR, pose estimation
+   ✓ User-Centric + IA    → 5+ papers,  foco: slicing, resource mgmt
+
+3. Vá ao SURVEY_IA_REDES_MOVEIS_2024-2025.md
+
+   Procure a seção correspondente:
+
+   • mMIMO           → Seções 1 (Channel Estimation), 2 (MIMO Detection)
+   • Cell-Free       → Seção 5 (Resource Allocation)
+   • O-RAN           → Seção 3 (RAN Intelligent Control)
+   • SDN             → Seção 4 (Network Slicing) + 8 (Traffic)
+   • Small Cells     → Seção 6 (Handover Prediction)
+   • WiFi Sensing    → Seção 7 (WiFi Sensing)
+   • User-Centric    → Seção 4 (Network Slicing)
+
+4. Escolha 2-3 papers principais
+
+   Critérios:
+   ✓ Survey/review (visão ampla)
+   ✓ Paper recente 2024-2025 (estado da arte)
+   ✓ Dataset público se possível
+   ✓ GitHub com código disponível
+
+5. Verifique complexidade: Tabela 7 (REFERENCIAS_RAPIDAS.md)
+
+   Tempo estimado:
+   • Introdução      → 2-3 semanas
+   • Intermediário   → 3-4 meses
+   • Avançado        → 5-6 meses
+   • Pesquisa        → 6-12 meses
+
+6. Procure dataset: Tabela 4 (REFERENCIAS_RAPIDAS.md)
+
+   Datasets públicos:
+   • EHUNAM (WiFi sensing)
+   • CSI-HAR (WiFi activity)
+   • 3GPP (cellular sims)
+   • Google/Facebook (traffic)
+
+7. Encontre código: Tabela 9 (REFERENCIAS_RAPIDAS.md)
+
+   Repositórios úteis:
+   • GNN-Communication-Networks (PyTorch)
+   • Traffic-flow-prediction (LSTM)
+   • WiFi sensing projects (múltiplos)
+
+8. Comece implementação
+
+   Ferramentas recomendadas (Tabela 5):
+   • PyTorch (pesquisa)
+   • PyTorch Geometric (GNN)
+   • MATLAB 5G Toolbox (educacional)
+   • NS-3 (simulação)
+
+================================================================================
+SEÇÃO B: SOU PROFESSOR - PREPARANDO DISCIPLINA
+================================================================================
+
+1. Abra: REFERENCIAS_RAPIDAS.md
+
+2. Selecione tópico de módulo (Tabela 8)
+
+   Exemplo: Network Slicing
+
+3. Vá ao SURVEY_IA_REDES_MOVEIS_2024-2025.md
+
+   Procure "Seção 4: Network Slicing Automation"
+
+4. Selecione 3-4 papers para leitura
+
+   Estratégia:
+   • 1 Survey abrangente (visão geral)
+   • 1 Paper DRL específico
+   • 1 Paper com XAI/segurança
+   • 1 Paper implementação prática
+
+5. Procure datasets públicos (Tabela 4)
+
+   Para laboratório:
+   • Simulações 3GPP standard
+   • NS-3 network simulator
+   • Dados sintéticos variados
+
+6. Selecione ferramentas (Tabela 5)
+
+   Para ensino:
+   • MATLAB 5G Toolbox (visualização)
+   • NS-3 (simulação realista)
+   • TensorFlow (prototipos rápidos)
+
+7. Prepare projeto final (Tabela 7)
+
+   Complexidade apropriada:
+   • Intro: Predição tráfego LSTM
+   • Médio: GNN power control
+   • Avançado: DRL for slicing
+
+================================================================================
+SEÇÃO C: SOU PESQUISADOR - IDENTIFICANDO GAPS
+================================================================================
+
+1. Abra: SURVEY_IA_REDES_MOVEIS_2024-2025.md
+
+2. Procure "Análise Transversal" (seção final)
+
+   10 tendências principais identificadas:
+
+   ALTA ATIVIDADE:
+   ✓ Model-driven DL        → Interpretabilidade, menos dados
+   ✓ GNN                    → Topologia de rede
+   ✓ Transformers           → Wireless physical layer
+   ✓ Explainability (XAI)   → Novo requisito 6G
+   ✓ Federated Learning     → Privacidade + distribuído
+
+   EMERGENTE:
+   ✓ RIS + IA              → Tecnologia nova (2024+)
+   ✓ THz + IA              → Fronteira, datasets limitados
+   ✓ WiFi 3D Pose          → CVPR 2024, inovador
+   ✓ Multi-agent RL        → Escalabilidade
+   ✓ 6G AI-Native          → IA integrada todo stack
+
+3. Identifique gaps em sua área
+
+   Procure combinações não exploradas:
+   • GNN + RL para distribuído?
+   • Federated Learning + RIS?
+   • Transformers + THz detection?
+
+4. Consulte papers relacionados
+
+   Use Tabela 2: Papers por método IA
+   Use Tabela 3: Papers por aplicação
+
+5. Verifique produções recentes
+
+   Verificar em:
+   • Tabela 6: Venues 2024-2025
+   • arXiv (pre-prints)
+   • Scientific Reports (Nature)
+   • IEEE Transactions
+
+6. Procure dados para pesquisa
+
+   Opções:
+   • Dados públicos (Tabela 4)
+   • Contato direto com autores
+   • Simular cenário próprio
+   • Colaboração com operadora
+
+================================================================================
+SEÇÃO D: APENAS NAVEGANDO / APRENDENDO
+================================================================================
+
+ROTEIROS RECOMENDADOS:
+
+1. EXPLORAÇÃO RÁPIDA (30 min)
+
+   a) Leia: README.md
+      → Visão geral do survey
+
+   b) Consulte: Tabela 8 (REFERENCIAS_RAPIDAS.md)
+      → Veja quais tópicos tem mais papers
+
+   c) Skim (leia rapidamente):
+      → Seção 11 do SURVEY (tópicos complementares)
+      → Introdução de seções que interessam
+
+2. APRENDIZADO MODERADO (2-3 horas)
+
+   a) Leia: REFERENCIAS_RAPIDAS.md completamente
+      → Entenda distribuição de papers/métodos
+
+   b) Escolha 2 seções do SURVEY
+      → Leia introdução + alguns papers principais
+
+   c) Explore: Tabela 9
+      → Veja código disponível
+      → Clone 1-2 repositórios de interesse
+
+3. APRENDIZADO PROFUNDO (8+ horas)
+
+   a) Leia: SURVEY_IA_REDES_MOVEIS_2024-2025.md completamente
+      → Compreenda todas as 11 seções
+
+   b) Consulte links originais
+      → Leia abstracts dos 100+ papers
+      → Veja code/datasets mencionados
+
+   c) Organize seus próprios resumos
+      → Crie planilha com papers de interesse
+      → Acompanhe lançamentos 2025+
+
+================================================================================
+ESTRUTURA RÁPIDA DO SURVEY
+================================================================================
+
+SEÇÕES NO DOCUMENTO PRINCIPAL:
+
+1. Channel Estimation & Precoding       → 1.1, 1.2, 1.3
+2. MIMO Detection com IA                → 2.1, 2.2
+3. O-RAN Intelligent Control            → 3.1, 3.2
+4. Network Slicing Automation           → 4.1, 4.2
+5. Resource Allocation Cell-Free        → 5.1
+6. Handover Prediction                  → 6.1
+7. WiFi Sensing com Deep Learning       → 7.1, 7.2
+8. Traffic Prediction                   → 8.1
+9. Beam Management/Selection             → 9.1
+10. Reinforcement Learning para Redes   → 10.1, 10.2
+11. Tópicos Complementares              → 11.1-11.6
+    - GNN, RIS, FL, SDN/NFV, THz, Transformers
+
+ANÁLISE FINAL:
+- Tendências principais
+- Datasets públicos
+- Frameworks recomendados
+- Guia de projetos
+
+================================================================================
+TABELAS RÁPIDAS
+================================================================================
+
+TABELA 2: Papers por Método IA
+├─ DNN/CNN              → Signal detection, channel est.
+├─ RNN/LSTM/GRU         → Traffic, handover, activity
+├─ GNN                  → Power control, resource alloc
+├─ Transformers         → Channel est., modulation, traffic
+├─ DRL/RL               → Slicing, handover, beam, RIS
+├─ Model-driven DL      → MIMO detect, RIS, deep unfolding
+├─ Federated Learning   → Mobile network mgmt, slicing
+└─ Hybrid architectures → CNN-GRU-LSTM, transformer+CNN
+
+TABELA 5: Frameworks (Top 5)
+├─ PyTorch             → Pesquisa preferida, GNN via Geometric
+├─ TensorFlow          → Production, Federated built-in
+├─ MATLAB 5G Toolbox   → Educacional, visualização
+├─ NS-3                → Simulação de rede
+└─ PyTorch Geometric   → GNN especializado
+
+TABELA 6: Melhores Venues
+├─ IEEE Trans on Wireless Comm (IEEE TWC)
+├─ Scientific Reports / Nature (Sci Reports)
+├─ ACM Computing Surveys
+├─ arXiv (pre-prints, últimas)
+└─ CVPR 2024 (Person-in-WiFi 3D)
+
+================================================================================
+DICAS DE LEITURA
+================================================================================
+
+PARA INICIANTES:
+1. Leia abstracts de 5-10 papers
+2. Escolha 1 topic e leia 3 papers inteiros
+3. Procure dataset + code para implementar
+4. Comece com projeto "introduction level"
+
+PARA INTERMEDIÁRIOS:
+1. Leia 2-3 surveys para visão ampla
+2. Compare métodos diferentes (DNN vs GNN vs RL)
+3. Reproduza código de paper
+4. Implemente variação do método
+
+PARA AVANÇADOS:
+1. Leia todos papers de 1 subtópico
+2. Identifique gaps não explorados
+3. Combine técnicas diferentes
+4. Proponha novo método híbrido
+
+================================================================================
+PRÓXIMAS AÇÕES RECOMENDADAS
+================================================================================
+
+HOJE (primeiras 30 min):
+☐ Abra este arquivo + README.md
+☐ Escolha sua categoria (A, B, C, ou D)
+☐ Siga instruções dessa seção
+
+SEMANA 1:
+☐ Leia papers selecionados (abstracts + intro)
+☐ Procure datasets mencionados
+☐ Clone código de referência
+
+SEMANA 2:
+☐ Entenda background teórico
+☐ Implemente baseline simples
+☐ Identifique gaps para extensão
+
+MESES 2-3:
+☐ Desenvolva ideia própria
+☐ Compare com baselines
+☐ Prepare apresentação/paper
+
+================================================================================
+SUPORTE E RECURSOS
+================================================================================
+
+SITES ÚTEIS:
+• arXiv.org           → Pre-prints recentes
+• IEEE Xplore         → Papers IEEE
+• ScienceDirect       → Journals Elsevier
+• Nature.com          → Scientific Reports
+• GitHub              → Código aberto
+
+BUSCA EFICIENTE:
+• Google Scholar      → "your topic" + "2024"
+• arXiv               → Filter by date
+• GitHub             → Filtrar por stars/language
+
+COMUNIDADES:
+• IEEE 802.11 (WiFi)
+• 3GPP (Cellular)
+• O-RAN Alliance      → Open-source RIC
+• TensorFlow/PyTorch  → Communities
+
+================================================================================
+CHECKLIST FINAL
+================================================================================
+
+Antes de começar seu projeto:
+
+☐ Escolheu tópico principal
+☐ Leu 2-3 papers de referência
+☐ Verificou dataset disponível
+☐ Encontrou código baseline
+☐ Instalou ferramentas necessárias
+☐ Definiu escopo do projeto
+☐ Estabeleceu timeline realista
+☐ Identificou mentor/advisor
+
+================================================================================
+CONTATO
+================================================================================
+
+Para dúvidas sobre:
+• Papers específicos     → Consulte URL no documento
+• Implementação          → GitHub dos autores
+• Dataset               → Artigo original ou contato direto
+• Projeto               → Seu advisor/professor
+
+================================================================================
+ÚLTIMA ATUALIZAÇÃO: Abril 2026
+COBERTURA: 100+ papers de 2024-2025
+STATUS: Pronto para uso imediato
+
+Para mais detalhes, consulte os 3 arquivos markdown principais.
+================================================================================
